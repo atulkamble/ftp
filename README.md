@@ -20,7 +20,9 @@ echo ftpuser | sudo tee /etc/vsftpd/lab_users >/dev/null
 ```
 ## Configure Service File
 ```
-sudo tee /etc/vsftpd/vsftpd.conf >/dev/null <<'EOF'
+sudo nano /etc/vsftpd/vsftpd.conf
+```
+```
 listen=YES
 anonymous_enable=NO
 local_enable=YES
@@ -32,10 +34,9 @@ userlist_file=/etc/vsftpd/lab_users
 chroot_local_user=YES
 local_root=/srv/ftp/ftpuser
 pasv_enable=YES
-pasv_address=YOUR_EC2_PUBLIC_IP
+pasv_address=54.196.73.81
 pasv_min_port=30000
 pasv_max_port=30010
-EOF
 ```
 ## Enable and Start Service
 ```
