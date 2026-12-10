@@ -1,5 +1,7 @@
 # FTP | Amazon Linux 2023 
 
+## Add SG - Inbound Rules
+
 | Security Group | Direction | Protocol | Port Range | Source | Purpose |
 |---|---|---|---|---|---|
 | SG | Inbound | TCP | 21 | `0.0.0.0/0` | FTP control connection |
