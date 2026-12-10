@@ -1,7 +1,6 @@
 # FTP | Amazon Linux 2023 
-
-// SG - Inbound - 21 
-Passive FTP data	30000–30010	MyIP or 0.0.0.0/0
+- SG | Inbound | 21 | 0.0.0.0/0 | FTP |
+- SG | Inbound | 30000–30010| MyIP OR 0.0.0.0/0 | Passive FTP |
 
 ```
 sudo dnf install -y --releasever=latest vsftpd
