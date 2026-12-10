@@ -1,6 +1,9 @@
 # FTP | Amazon Linux 2023 
-| SG | Inbound | 21 | 0.0.0.0/0 | FTP |
-| SG | Inbound | 30000–30010| MyIP OR 0.0.0.0/0 | Passive FTP |
+
+| Security Group | Direction | Protocol | Port Range | Source | Purpose |
+|---|---|---|---|---|---|
+| SG | Inbound | TCP | 21 | `0.0.0.0/0` | FTP control connection |
+| SG | Inbound | TCP | 30000–30010 | My IP or `0.0.0.0/0` | Passive FTP data connections |
 
 ```
 sudo dnf install -y --releasever=latest vsftpd
